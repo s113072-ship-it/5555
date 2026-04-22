@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>五子棋</h1>
+    <div id="game-container">
+        <div id="controls">
+            <label for="difficulty-select">難度:</label>
+            <select id="difficulty-select">
+                <option value="easy">簡單</option>
+                <option value="medium" selected>中等</option>
+                <option value="hard">困難</option>
+            </select>
+            <p>獎勵: <span id="rewards-display">0</span> 金幣</p>
+        </div>
+        <div id="board"></div>
+        <div id="game-info">
+            <p>當前玩家: <span id="current-player">黑子</span></p>
+            <button id="reset-button">重新開始</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
